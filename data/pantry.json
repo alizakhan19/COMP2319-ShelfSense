@@ -1,0 +1,20 @@
+{
+  "last_updated": "2026-11-28",
+  "items": [
+    {"id": "P01", "name": "brown lentils", "quantity": 400, "unit": "g", "location": "pantry"},
+    {"id": "P02", "name": "olive oil", "quantity": 350, "unit": "ml", "location": "pantry"},
+    {"id": "P03", "name": "onion", "quantity": 3, "unit": "pcs", "location": "fridge"},
+    {"id": "P04", "name": "garlic", "quantity": 1, "unit": "bulb", "location": "pantry"},
+    {"id": "P05", "name": "canned tomatoes", "quantity": 2, "unit": "cans", "location": "pantry"},
+    {"id": "P06", "name": "rice", "quantity": 800, "unit": "g", "location": "pantry"},
+    {"id": "P07", "name": "eggs", "quantity": 6, "unit": "pcs", "location": "fridge"},
+    {"id": "P08", "name": "spinach", "quantity": 150, "unit": "g", "location": "fridge"},
+    {"id": "P09", "name": "chickpeas", "quantity": 1, "unit": "can", "location": "pantry"},
+    {"id": "P10", "name": "pasta", "quantity": 400, "unit": "g", "location": "pantry"},
+    {"id": "P11", "name": "carrots", "quantity": 4, "unit": "pcs", "location": "fridge"},
+    {"id": "P12", "name": "salt", "quantity": 1, "unit": "box", "location": "pantry"},
+    {"id": "P13", "name": "black pepper", "quantity": 1, "unit": "jar", "location": "pantry"},
+    {"id": "P14", "name": "cumin", "quantity": 1, "unit": "jar", "location": "pantry"},
+    {"id": "P15", "name": "vegetable stock cubes", "quantity": 8, "unit": "pcs", "location": "pantry"}
+  ]
+}

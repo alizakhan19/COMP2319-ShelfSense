@@ -1,0 +1,110 @@
+[
+  {
+    "id": "R01",
+    "title": "Simple Lentil Soup",
+    "servings": 4,
+    "time_min": 40,
+    "ingredients": [
+      {"name": "brown lentils", "qty": 200, "unit": "g"},
+      {"name": "onion", "qty": 1, "unit": "pcs"},
+      {"name": "carrot", "qty": 2, "unit": "pcs"},
+      {"name": "garlic", "qty": 2, "unit": "cloves"},
+      {"name": "canned tomatoes", "qty": 1, "unit": "can"},
+      {"name": "vegetable stock cubes", "qty": 2, "unit": "pcs"},
+      {"name": "olive oil", "qty": 15, "unit": "ml"},
+      {"name": "cumin", "qty": 1, "unit": "tsp"},
+      {"name": "salt", "qty": 1, "unit": "to taste"},
+      {"name": "black pepper", "qty": 1, "unit": "to taste"}
+    ],
+    "steps": [
+      "Heat oil, soften onion, carrot and garlic.",
+      "Add lentils, tomatoes, stock and cumin. Simmer 25-30 min.",
+      "Season and serve."
+    ],
+    "tags": ["soup", "vegan", "high-protein"]
+  },
+  {
+    "id": "R02",
+    "title": "Chickpea Spinach Stir",
+    "servings": 2,
+    "time_min": 20,
+    "ingredients": [
+      {"name": "chickpeas", "qty": 1, "unit": "can"},
+      {"name": "spinach", "qty": 100, "unit": "g"},
+      {"name": "onion", "qty": 1, "unit": "pcs"},
+      {"name": "garlic", "qty": 2, "unit": "cloves"},
+      {"name": "olive oil", "qty": 10, "unit": "ml"},
+      {"name": "cumin", "qty": 0.5, "unit": "tsp"},
+      {"name": "salt", "qty": 1, "unit": "to taste"}
+    ],
+    "steps": [
+      "Sauté onion and garlic in oil.",
+      "Add drained chickpeas and cumin, heat through.",
+      "Add spinach until wilted. Season."
+    ],
+    "tags": ["quick", "vegan", "one-pan"]
+  },
+  {
+    "id": "R03",
+    "title": "Egg Fried Rice",
+    "servings": 2,
+    "time_min": 25,
+    "ingredients": [
+      {"name": "rice", "qty": 300, "unit": "g cooked"},
+      {"name": "eggs", "qty": 3, "unit": "pcs"},
+      {"name": "onion", "qty": 0.5, "unit": "pcs"},
+      {"name": "garlic", "qty": 1, "unit": "clove"},
+      {"name": "olive oil", "qty": 15, "unit": "ml"},
+      {"name": "salt", "qty": 1, "unit": "to taste"},
+      {"name": "black pepper", "qty": 1, "unit": "to taste"}
+    ],
+    "steps": [
+      "Cook rice if needed and cool slightly.",
+      "Scramble eggs in oil, set aside.",
+      "Stir-fry onion and garlic, add rice, then eggs. Season."
+    ],
+    "tags": ["quick", "budget"]
+  },
+  {
+    "id": "R04",
+    "title": "Tomato Pasta",
+    "servings": 3,
+    "time_min": 25,
+    "ingredients": [
+      {"name": "pasta", "qty": 300, "unit": "g"},
+      {"name": "canned tomatoes", "qty": 1, "unit": "can"},
+      {"name": "onion", "qty": 1, "unit": "pcs"},
+      {"name": "garlic", "qty": 2, "unit": "cloves"},
+      {"name": "olive oil", "qty": 20, "unit": "ml"},
+      {"name": "salt", "qty": 1, "unit": "to taste"},
+      {"name": "black pepper", "qty": 1, "unit": "to taste"}
+    ],
+    "steps": [
+      "Cook pasta according to package.",
+      "Sauté onion and garlic, add tomatoes, simmer 10 min.",
+      "Toss with drained pasta."
+    ],
+    "tags": ["classic", "vegetarian"]
+  },
+  {
+    "id": "R05",
+    "title": "Carrot Lentil Dal",
+    "servings": 3,
+    "time_min": 35,
+    "ingredients": [
+      {"name": "brown lentils", "qty": 150, "unit": "g"},
+      {"name": "carrots", "qty": 3, "unit": "pcs"},
+      {"name": "onion", "qty": 1, "unit": "pcs"},
+      {"name": "garlic", "qty": 2, "unit": "cloves"},
+      {"name": "cumin", "qty": 1, "unit": "tsp"},
+      {"name": "vegetable stock cubes", "qty": 1, "unit": "pcs"},
+      {"name": "olive oil", "qty": 10, "unit": "ml"}
+    ],
+    "steps": [
+      "Sauté onion, garlic, carrots and cumin.",
+      "Add lentils and stock, simmer until soft.",
+      "Mash lightly if desired."
+    ],
+    "tags": ["vegan", "comfort"]
+  }
+]

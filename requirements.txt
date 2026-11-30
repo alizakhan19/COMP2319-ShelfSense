@@ -1,0 +1,7 @@
+# ShelfSense — pinned for reproducibility (Python 3.10+)
+# No cloud SDKs required. Ollama is called via stdlib urllib.
+# Optional: install ollama Python package if you prefer the official client.
+# ollama==0.3.3
+
+# For evaluation scripts only
+pytest==8.3.3
